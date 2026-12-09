@@ -198,14 +198,14 @@ const Saas = () => {
           </motion.div>
           
           <h2 className="text-5xl md:text-7xl font-bold text-foreground mb-8" style={{ fontFamily: "'Caveat', cursive" }}>Wanna gain access to all this?</h2>
-          <p className="text-xl text-muted-foreground mb-12 max-w-2xl mx-auto">Join the community. Hop into the Slack and start building with hundreds of other young creators.</p>
+          <p className="text-xl text-muted-foreground mb-12 max-w-2xl mx-auto">Create your verified Zuup identity with Passkeys and DigiLocker KYC to access every builder tool.</p>
           <a
-            href="https://zuup.dev/join"
+            href="https://join.zuup.dev"
             target="_blank"
             rel="noopener noreferrer"
             className="inline-flex justify-center items-center gap-4 px-12 py-6 bg-primary text-primary-foreground font-bold text-2xl rounded-2xl hover:-translate-y-2 hover:shadow-[8px_8px_0px_0px_rgba(255,61,127,0.3)] transition-all"
           >
-            Join Slack <ExternalLink size={24} />
+            Join Zuup <ExternalLink size={24} />
           </a>
         </div>
 

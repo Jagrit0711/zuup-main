@@ -34,8 +34,8 @@ const ecosystemApps = [
 ];
 
 const communityLinks = [
-  { name: "User Dashboard", url: "https://dashboard.zuup.dev/profile" },
-  { name: "Slack Community", url: "https://faraway.zuup.dev/slack" },
+  { name: "Account & Passkeys", url: "https://auth.zuup.dev/account" },
+  { name: "Join & Aadhaar KYC", url: "https://join.zuup.dev" },
   { name: "Open Source (GitHub)", url: "https://github.com/jagrit0711" },
 ];
 

@@ -136,7 +136,7 @@ const About = () => {
             { label: "Across India", value: "Multiple Cities" },
             { label: "Leadership Team", value: "Youth-Led" },
             { label: "Active Users", value: "3,000" },
-            { label: "Slack Community", value: "2,000+" },
+            { label: "Verified Builders", value: "2,000+" },
           ].map((stat, i) => (
             <div key={i}>
               <div className="text-3xl sm:text-4xl font-bold text-primary mb-2">{stat.value}</div>

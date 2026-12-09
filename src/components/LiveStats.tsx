@@ -6,7 +6,7 @@ const stats = [
   { icon: Database, label: "Supabase Auth Logins", value: "54,321", color: "text-green-400" },
   { icon: Activity, label: "Currently Online", value: "2,465", color: "text-primary" },
   { icon: Users, label: "Total Community Members", value: "123,057", color: "text-blue-400" },
-  { icon: MessageSquare, label: "Total Slack Messages", value: "27,844", color: "text-[#E01E5A]" },
+  { icon: MessageSquare, label: "Verified Builders", value: "27,844", color: "text-[#E01E5A]" },
   { icon: Code, label: "Open Source Commits", value: "8,942", color: "text-purple-400" },
 ];
 
