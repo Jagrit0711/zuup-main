@@ -34,9 +34,9 @@ const Navbar = () => {
       >
         <Link to={routes.home} className="flex items-center pl-4 pr-2 group">
           <motion.img
-            src="/lovable-uploads/b44b8051-6117-4b37-999d-014c4c33dd13.png"
+            src="/zuupw.png"
             alt="Zuup Logo"
-            className="h-8 w-auto scale-[1.3] origin-left transition-transform duration-300"
+            className="h-9 w-auto scale-[1.3] origin-left transition-transform duration-300"
             whileHover={{ scale: 1.4, rotate: 5 }}
             whileTap={{ scale: 0.95 }}
           />
@@ -75,7 +75,7 @@ const Navbar = () => {
         >
           <Link to={routes.home} className="flex items-center pl-2 group">
             <motion.img
-              src="/lovable-uploads/b44b8051-6117-4b37-999d-014c4c33dd13.png"
+              src="/zuupw.png"
               alt="Zuup Logo"
               className="h-8 w-auto scale-[1.3] origin-left"
             />
