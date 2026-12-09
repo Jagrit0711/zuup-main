@@ -24,7 +24,7 @@ const Hero = () => {
           transition={{ duration: 8, repeat: Infinity, ease: "easeInOut" }}
         />
         <motion.div 
-          className="absolute bottom-[10%] right-[10%] w-[500px] h-[500px] md:w-[700px] md:h-[700px] bg-primary/10 rounded-full blur-[150px] mix-blend-screen"
+          className="absolute bottom-[10%] right-[10%] w-[500px] h-[500px] md:w-[700px] md:h-[700px] bg-blue-500/10 rounded-full blur-[150px] mix-blend-screen"
           animate={{ scale: [1, 1.2, 1], opacity: [0.2, 0.4, 0.2] }}
           transition={{ duration: 10, repeat: Infinity, ease: "easeInOut", delay: 2 }}
         />
@@ -74,18 +74,6 @@ const Hero = () => {
             <StatItem value="3" label="Countries" />
           </div>
 
-          {/* Moza mascot */}
-          <motion.div
-            className="relative z-10 mt-8 md:mt-16 hidden md:block"
-            animate={{ y: [0, -10, 0], opacity: [0.8, 1, 0.8] }}
-            transition={{ duration: 4, repeat: Infinity, ease: "easeInOut" }}
-          >
-            <img
-              src="/moza-cool.png"
-              alt="Moza mascot"
-              className="w-48 md:w-64 h-auto drop-shadow-2xl"
-            />
-          </motion.div>
         </motion.div>
       </div>
     </div>
