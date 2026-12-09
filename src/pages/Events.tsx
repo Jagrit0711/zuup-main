@@ -129,10 +129,18 @@ const Events = () => {
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 1, delay: 0.5 }}
-            className="text-xl md:text-3xl text-muted-foreground font-medium max-w-3xl leading-relaxed mx-auto relative z-10"
+            className="text-xl md:text-3xl text-muted-foreground font-medium max-w-3xl leading-relaxed mx-auto relative z-10 mb-8"
           >
             Hackathons, bootcamps, and tech meetups. Get off the internet and come build with us in person.
           </motion.p>
+          <a
+            href="https://events.zuup.dev"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="relative z-10 inline-flex items-center justify-center rounded-full bg-primary px-6 py-3 text-sm font-semibold text-primary-foreground shadow-lg hover:bg-primary/90 transition-colors"
+          >
+            Open Event RSVP &amp; Pass Portal
+          </a>
         </div>
 
         {/* Events Feed Grid */}
@@ -158,7 +166,7 @@ const Events = () => {
                 location="India · Dubai · Giza"
                 description="A selective student fellowship focused on execution. We don't believe students learn through PDFs. Deploy skills to run actual campaigns for Gurudikshaam."
                 image={artCohort}
-                link="https://summer.zuup.dev"
+                link="https://zuupsummer26.pages.dev"
                 linkText="Apply for Cohort"
                 isPast={false}
               />
@@ -187,7 +195,7 @@ const Events = () => {
                 location="Delhi -> Mussoorie"
                 description="Hack the night away. We pick you up from Delhi and head to the mountains. Theme: Signal in the sky. Built something that helps people notice hidden patterns under the stars."
                 image={artStargazing}
-                link="https://stargazing.zuup.dev"
+                link="https://stargazering.pages.dev"
                 linkText="View Event"
                 isPast={true}
               />

@@ -35,29 +35,16 @@
     <!-- Open Graph -->
     
     
-    <meta property="og:image" content="https://zuup.dev/og-image.png">
+    <meta property="og:site_name" content="Zuup" />
+    <meta property="og:locale" content="en_US" />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta property="og:image:alt" content="Zuup — Empowering Youth Through Digital Skills" />
-    <meta property="og:url" content="https://zuup.dev" />
-    <meta property="og:type" content="website" />
-    <meta property="og:site_name" content="Zuup" />
-    <meta property="og:locale" content="en_US" />
     
     <!-- Twitter -->
-    <meta name="twitter:card" content="summary_large_image" />
-    
-    
-    <meta name="twitter:image" content="https://zuup.dev/og-image.png">
     <meta name="twitter:image:alt" content="Zuup — Empowering Youth Through Digital Skills" />
     <meta name="twitter:site" content="@zuup_official" />
     <meta name="twitter:creator" content="@jagritsachdev" />
-    
-    <!-- SEO -->
-    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
-    <meta name="googlebot" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1" />
-    <meta name="bingbot" content="index, follow" />
-    <link rel="canonical" href="https://zuup.dev" />
     <meta property="article:publisher" content="https://www.linkedin.com/in/jagritsachdev" />
 
     <!-- Brand Disambiguation: Zuup is NOT the shoe store -->
@@ -289,11 +276,6 @@
         }
       ]
     </script>
-
-    <meta property="og:title" content="Zuup — A Movement Building Real Engineering & Cool Tech">
-  <meta name="twitter:title" content="Zuup — A Movement Building Real Engineering & Cool Tech">
-  <meta property="og:description" content="Zuup is a movement that forces young people to build incredibly cool tech, training underprivileged youth in graphic design, video editing, coding &amp; freelancing.">
-  <meta name="twitter:description" content="Zuup is a movement that forces young people to build incredibly cool tech, training underprivileged youth in graphic design, video editing, coding &amp; freelancing.">
 </head>
 
   <body>
@@ -302,22 +284,18 @@
         window.location.replace('https://zuup.dev' + window.location.pathname + window.location.search + window.location.hash);
       }
     </script>
-    <div id="root">
-      <h1 style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0)">Zuup — Teen-Led NPO Empowering Youth with Digital Skills</h1>
-    </div>
+    <div id="root"></div>
     <script>
       if ('serviceWorker' in navigator) {
         window.addEventListener('load', () => {
           navigator.serviceWorker.register('/sw.js')
             .then(reg => {
               reg.update();
-              console.log('SW registered:', reg);
             })
-            .catch(err => console.log('SW registration failed:', err));
+            .catch(() => {});
         });
       }
     </script>
-    <script src="https://cdn.gpteng.co/gptengineer.js" type="module"></script>
     <script type="module" src="/src/main.tsx"></script>
 
     <!-- Clean DOM for SEO -->

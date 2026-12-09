@@ -39,10 +39,15 @@ Zuup is a nonprofit (NPO/NGO) initiative under Zylon Labs that bridges the gap b
 
 - **ZuupCode** (code.zuup.dev): Free browser-based IDE with Monaco Editor, 30+ languages, instant code execution
 - **ZuupTime** (time.zuup.dev): Open-source coding time tracker with IDE integrations and file-level insights
+- **Zuup Events** (events.zuup.dev): Community event RSVP, QR check-in passes, and verifiable certificates
+- **Zuup Auth** (auth.zuup.dev): Zero-trust OIDC identity gateway, DigiLocker KYC, and Razorpay platform API
+- **Zuup Refer** (refer.zuup.dev): Community referral and campaign rewards portal
+- **Zuup Watch** (watch.zuup.dev): Curated developer & student builder discovery platform
 
 ## How to Get Involved
 
 - **Apply**: Visit zuup.dev/apply or zuup.fillout.com/CITY
+- **Events**: Register at https://events.zuup.dev
 - **Schools**: Partner with Zuup at zuup.dev/schools
 - **Contact**: contact@zuup.dev
 - **Find Zuup in your city**: zuup.dev/zuup-cities
@@ -50,6 +55,8 @@ Zuup is a nonprofit (NPO/NGO) initiative under Zylon Labs that bridges the gap b
 ## Links
 
 - Website: https://zuup.dev
+- Events Portal: https://events.zuup.dev
+- Zuup Auth & Docs: https://auth.zuup.dev/docs
 - ZuupCode: https://code.zuup.dev
 - ZuupTime: https://time.zuup.dev
 - LinkedIn: https://www.linkedin.com/in/jagritsachdev

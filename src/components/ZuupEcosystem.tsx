@@ -39,8 +39,8 @@ const features = [
     description: "Our international expansion testing phase in Egypt (Alpha)."
   },
   {
-    title: "dubai.zuup.dev",
-    description: "Scaling our youth empowerment mission to the UAE (Alpha)."
+    title: "events.zuup.dev",
+    description: "Community event RSVP passes, QR check-in booths, and verifiable certificates."
   }
 ];
 
