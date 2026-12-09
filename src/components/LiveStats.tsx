@@ -3,7 +3,7 @@ import { Activity, Database, Users, MessageSquare, CloudLightning, Code } from "
 
 const stats = [
   { icon: CloudLightning, label: "Edge Functions Executed", value: "1,245,892", color: "text-yellow-400" },
-  { icon: Database, label: "Supabase Auth Logins", value: "54,321", color: "text-green-400" },
+  { icon: Database, label: "Supabase Auth Logins", value: "54,321", color: "text-primary" },
   { icon: Activity, label: "Currently Online", value: "2,465", color: "text-primary" },
   { icon: Users, label: "Total Community Members", value: "123,057", color: "text-blue-400" },
   { icon: MessageSquare, label: "Verified Builders", value: "27,844", color: "text-[#E01E5A]" },

@@ -149,7 +149,7 @@ const Join = () => {
         <main className="flex-1 pt-28 pb-20 px-4 sm:px-6 max-w-5xl w-full mx-auto">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
             <div className="lg:col-span-5 space-y-6">
-              <div className="inline-flex items-center gap-2 px-3 py-1 rounded-md border border-emerald-500/30 bg-emerald-500/10 text-emerald-400 text-xs font-mono uppercase tracking-wider">
+              <div className="inline-flex items-center gap-2 px-3 py-1 rounded-md border border-primary/30 bg-primary/10 text-primary text-xs font-mono uppercase tracking-wider">
                 <ShieldCheck className="w-3.5 h-3.5" />
                 MeriPehchaan · Aadhaar PKCE
               </div>
@@ -174,11 +174,11 @@ const Join = () => {
                       key={step.n}
                       className={`p-4 rounded-lg border transition-colors ${
                         done || active
-                          ? "border-emerald-500/40 bg-emerald-500/[0.06]"
+                          ? "border-primary/40 bg-primary/[0.06]"
                           : "border-white/10 bg-[#111114]"
                       }`}
                     >
-                      <div className="text-[11px] font-mono uppercase tracking-wider text-emerald-400">
+                      <div className="text-[11px] font-mono uppercase tracking-wider text-primary">
                         Step {step.n} {done ? "· Verified" : active ? "· Current" : ""}
                       </div>
                       <div className="text-sm font-semibold text-white mt-0.5">{step.title}</div>
@@ -193,7 +193,7 @@ const Join = () => {
               <div className="rounded-xl border border-white/10 bg-[#111114] p-6 sm:p-8 shadow-2xl">
                 {loading ? (
                   <div className="py-14 flex flex-col items-center justify-center text-zinc-400 gap-3">
-                    <Loader2 className="w-6 h-6 animate-spin text-emerald-400" />
+                    <Loader2 className="w-6 h-6 animate-spin text-primary" />
                     <span className="text-sm font-mono">Checking Zuup session...</span>
                   </div>
                 ) : (
@@ -208,7 +208,7 @@ const Join = () => {
                     {isVerified ? (
                       <div className="space-y-6">
                         <div className="flex items-center gap-3">
-                          <div className="w-11 h-11 rounded-lg bg-emerald-500/15 border border-emerald-500/30 flex items-center justify-center text-emerald-400">
+                          <div className="w-11 h-11 rounded-lg bg-primary/15 border border-primary/30 flex items-center justify-center text-primary">
                             <CheckCircle2 className="w-6 h-6" />
                           </div>
                           <div>
@@ -226,7 +226,7 @@ const Join = () => {
                           </div>
                           <div className="p-3.5 rounded-lg bg-[#09090b] border border-white/10">
                             <div className="text-[11px] font-mono text-zinc-500 uppercase">Masked Aadhaar</div>
-                            <div className="text-sm font-mono text-emerald-400 mt-1">
+                            <div className="text-sm font-mono text-primary mt-1">
                               {kycData?.masked_aadhaar || "XXXX-XXXX-VERIFIED"}
                             </div>
                           </div>
@@ -235,7 +235,7 @@ const Join = () => {
                         <div className="grid sm:grid-cols-2 gap-3 pt-2">
                           <a
                             href={`${AUTH_ORIGIN}/account`}
-                            className="inline-flex items-center justify-center gap-2 px-4 py-3 rounded-lg bg-emerald-500 text-zinc-950 font-semibold text-sm hover:bg-emerald-400 transition-colors"
+                            className="inline-flex items-center justify-center gap-2 px-4 py-3 rounded-lg bg-primary text-zinc-950 font-semibold text-sm hover:bg-primary transition-colors"
                           >
                             <Fingerprint className="w-4 h-4" /> Set Up Passkey
                           </a>
@@ -250,7 +250,7 @@ const Join = () => {
                     ) : accessToken ? (
                       <div className="space-y-6">
                         <div>
-                          <div className="text-xs font-mono text-emerald-400 uppercase tracking-wider">Step 02 · Citizen KYC</div>
+                          <div className="text-xs font-mono text-primary uppercase tracking-wider">Step 02 · Citizen KYC</div>
                           <h2 className="text-2xl font-bold text-white mt-1">Verify Aadhaar via MeriPehchaan</h2>
                           <p className="text-sm text-zinc-400 mt-2">
                             Signed in as <span className="font-mono text-zinc-200">{userEmail}</span>. Authorize DigiLocker to complete your membership.
@@ -268,7 +268,7 @@ const Join = () => {
                           type="button"
                           disabled={busy}
                           onClick={startKyc}
-                          className="w-full inline-flex items-center justify-center gap-2 px-5 py-3.5 rounded-lg bg-emerald-500 text-zinc-950 font-semibold text-sm hover:bg-emerald-400 transition-colors disabled:opacity-60"
+                          className="w-full inline-flex items-center justify-center gap-2 px-5 py-3.5 rounded-lg bg-primary text-zinc-950 font-semibold text-sm hover:bg-primary transition-colors disabled:opacity-60"
                         >
                           {busy ? (
                             <>
@@ -301,7 +301,7 @@ const Join = () => {
                     ) : (
                       <div className="space-y-6">
                         <div>
-                          <div className="text-xs font-mono text-emerald-400 uppercase tracking-wider">Step 01 · Identity</div>
+                          <div className="text-xs font-mono text-primary uppercase tracking-wider">Step 01 · Identity</div>
                           <h2 className="text-2xl font-bold text-white mt-1">Start Verified Onboarding</h2>
                           <p className="text-sm text-zinc-400 mt-2">
                             Create your Zuup member account (or sign in with Google, Email, or Passkey) and complete MeriPehchaan Aadhaar verification.
@@ -311,7 +311,7 @@ const Join = () => {
                         <div className="grid gap-3">
                           <a
                             href={signupPortalHref}
-                            className="w-full inline-flex items-center justify-center gap-2 px-5 py-3.5 rounded-lg bg-emerald-500 text-zinc-950 font-semibold text-sm hover:bg-emerald-400 transition-colors"
+                            className="w-full inline-flex items-center justify-center gap-2 px-5 py-3.5 rounded-lg bg-primary text-zinc-950 font-semibold text-sm hover:bg-primary transition-colors"
                           >
                             Create Account &amp; Verify Aadhaar <ArrowRight className="w-4 h-4" />
                           </a>
@@ -325,7 +325,7 @@ const Join = () => {
 
                         <div className="p-4 rounded-lg bg-[#09090b] border border-white/10 text-xs text-zinc-400 flex items-center justify-between gap-4">
                           <span>Hosted securely at <span className="font-mono text-zinc-200">auth.zuup.dev</span> with Cloudflare Turnstile</span>
-                          <span className="font-mono text-emerald-400 shrink-0">PKCE 2.0</span>
+                          <span className="font-mono text-primary shrink-0">PKCE 2.0</span>
                         </div>
                       </div>
                     )}
