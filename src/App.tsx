@@ -15,6 +15,8 @@ import Saas from "./pages/Saas";
 import Events from "./pages/Events";
 import Moza from "./pages/Moza";
 import Privacy from "./pages/Privacy";
+import Terms from "./pages/Terms";
+import Cookies from "./pages/Cookies";
 import NotFound from "./pages/NotFound";
 import Careers from "./pages/Careers";
 import JobDetail from "./pages/JobDetail";
