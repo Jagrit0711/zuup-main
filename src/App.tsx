@@ -75,6 +75,8 @@ const App = () => (
           <Route path={routes.events} element={<Events />} />
           <Route path={routes.moza} element={<Moza />} />
           <Route path={routes.privacy} element={<Privacy />} />
+          <Route path={routes.terms} element={<Terms />} />
+          <Route path={routes.cookies} element={<Cookies />} />
           <Route path={routes.legal} element={<Privacy />} />
           <Route path={routes.careers} element={<Careers />} />
           <Route path="/careers/:slug" element={<JobDetail />} />
