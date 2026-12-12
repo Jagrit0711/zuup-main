@@ -225,7 +225,7 @@ const Terms = () => {
                   and services that may be displayed, accessed, or available through the Service.
                   Such third-party content, APIs, and services have their own terms of use that
                   also govern your use thereof.
-                </li>
+                </p>
               </div>
             </motion.div>
 
