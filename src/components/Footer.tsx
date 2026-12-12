@@ -80,6 +80,9 @@ const Footer = () => {
               <FooterLink href={routes.schools} isRoute>Schools</FooterLink>
               <FooterLink href="https://dashboard.zuup.dev">Dashboard</FooterLink>
               <FooterLink href={routes.privacy} isRoute>Privacy Policy</FooterLink>
+              <FooterLink href={routes.terms} isRoute>Terms of Service</FooterLink>
+              <FooterLink href={routes.cookies} isRoute>Cookie Policy</FooterLink>
+              <FooterLink href="/legal" isRoute>Legal Hub</FooterLink>
             </ul>
           </div>
 
