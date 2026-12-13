@@ -1,6 +1,12 @@
 {
   "redirects": [
     {
+      "source": "/",
+      "has": [{ "type": "host", "value": "www.zuup.dev" }],
+      "destination": "https://zuup.dev/",
+      "permanent": true
+    },
+    {
       "source": "/:path*",
       "has": [{ "type": "host", "value": "www.zuup.dev" }],
       "destination": "https://zuup.dev/:path*",
