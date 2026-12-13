@@ -13,9 +13,9 @@ const Index = () => {
   return (
     <>
       <SEO 
-        title="Zuup — We build builders." 
-        description="Zuup is a nonprofit empowering youth through tech, counseling, and community building." 
-        path="/" 
+        title="Zuup | Youth Tech Nonprofit in India"
+        description="Zuup is a youth-led nonprofit helping young people build skills in coding, design, freelancing, and technology through free learning and community."
+        path="/"
       />
       <div className="min-h-screen bg-background font-sans">
       <Navbar />

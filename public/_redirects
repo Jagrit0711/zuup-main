@@ -1,1 +1,7 @@
+https://www.zuup.dev/* https://zuup.dev/:splat 301!
+/zuup-in/new-delhi /zuup-in/delhi 301!
+/zuup-in/bengaluru /zuup-in/bangalore 301!
+/zuup-in/gurugram /zuup-in/gurgaon 301!
+/zuup-in/vizag /zuup-in/visakhapatnam 301!
+/zuup-in/mysore /zuup-in/mysuru 301!
 /* /index.html 200
