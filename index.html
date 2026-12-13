@@ -10,6 +10,14 @@
     <meta name="theme-color" content="#0a0a0f" />
     <link rel="canonical" href="https://zuup.dev/" />
     <meta name="robots" content="index, follow, max-image-preview:large" />
+    <script>
+      (() => {
+        const canonical = document.querySelector('link[rel="canonical"]');
+        if (!canonical) return;
+        const path = window.location.pathname.replace(/\/+$/, '') || '/';
+        canonical.setAttribute('href', `https://zuup.dev${path}`);
+      })();
+    </script>
 
     <!-- Performance: DNS Prefetch & Preconnect for critical third-party origins -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
